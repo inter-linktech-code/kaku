@@ -1,0 +1,371 @@
+
+.kaku-header {
+  position: absolute;
+  z-index: 100;
+  top: 0;
+  left: 0;
+  width: 100%;
+  color: #fff;
+  background: linear-gradient(
+    180deg,
+    rgba(8, 28, 19, 0.78) 0%,
+    rgba(8, 28, 19, 0.25) 75%,
+    transparent 100%
+  );
+}
+
+.kaku-nav-inner {
+  width: min(1480px, calc(100% - 9%));
+  min-height: 94px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.kaku-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+  color: #fff;
+  text-decoration: none;
+}
+
+.kaku-logo-emblem {
+  width: 67px;
+  height: 67px;
+  border: 3px solid #e8b957;
+  border-radius: 50%;
+  position: relative;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+
+.kaku-logo-sun {
+  position: absolute;
+  width: 25px;
+  height: 25px;
+  top: 8px;
+  right: 10px;
+  border-radius: 50%;
+  background: #e8b957;
+  opacity: 0.9;
+}
+
+.kaku-logo-hill {
+  position: absolute;
+  width: 80px;
+  height: 35px;
+  left: -7px;
+  bottom: -13px;
+  transform: rotate(-14deg);
+  border-top: 4px solid #e8b957;
+  border-radius: 50%;
+}
+
+.kaku-logo-animal {
+  position: relative;
+  z-index: 2;
+  font-family: Georgia, serif;
+  font-size: 36px;
+  font-weight: 800;
+  color: #fff;
+  text-shadow: 0 2px 8px #102b1c;
+}
+
+.kaku-logo-copy {
+  display: flex;
+  flex-direction: column;
+  line-height: 1;
+}
+
+.kaku-logo-copy strong {
+  font-size: 34px;
+  letter-spacing: 2px;
+  font-weight: 850;
+}
+
+.kaku-logo-copy small {
+  color: #e9b957;
+  font-size: 12px;
+  letter-spacing: 1.3px;
+  margin-top: 5px;
+  font-weight: 700;
+}
+
+.kaku-navigation {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+
+.kaku-nav-item {
+  position: relative;
+}
+
+.kaku-nav-link {
+  min-height: 42px;
+  padding: 0 12px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #fff;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 650;
+  white-space: nowrap;
+  transition: 0.25s ease;
+}
+
+.kaku-nav-link:hover,
+.kaku-nav-link.active {
+  color: #172b1d;
+  background: #f4c66e;
+  border-radius: 30px;
+}
+
+.kaku-dropdown {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  width: 245px;
+  padding: 9px;
+  border-radius: 12px;
+  background: #fffdf6;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(8px);
+  transition: 0.2s ease;
+}
+
+.kaku-nav-item:hover .kaku-dropdown,
+.kaku-nav-item:focus-within .kaku-dropdown {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.kaku-dropdown a {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  color: #203b2a;
+  text-decoration: none;
+  font-size: 13px;
+  border-radius: 7px;
+}
+
+.kaku-dropdown a:hover {
+  background: #f2eee2;
+}
+
+.kaku-nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex-shrink: 0;
+}
+
+.kaku-whatsapp {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #fff;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.kaku-whatsapp svg {
+  color: #9de2aa;
+}
+
+.kaku-book-button {
+  min-height: 45px;
+  padding: 0 21px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  color: #172719;
+  background: #f4c66e;
+  border-radius: 30px;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 800;
+  white-space: nowrap;
+  transition: 0.25s ease;
+}
+
+.kaku-book-button:hover {
+  background: #fff0c9;
+  transform: translateY(-2px);
+}
+
+.kaku-mobile-toggle {
+  display: none;
+  border: 0;
+  color: #fff;
+  background: transparent;
+  cursor: pointer;
+}
+
+@media (max-width: 1180px) {
+  .kaku-nav-inner {
+    width: calc(100% - 5%);
+  }
+
+  .kaku-navigation {
+    gap: 0;
+  }
+
+  .kaku-nav-link {
+    padding: 0 8px;
+    font-size: 12px;
+  }
+
+  .kaku-nav-actions {
+    gap: 10px;
+  }
+
+  .kaku-whatsapp span {
+    display: none;
+  }
+}
+
+@media (max-width: 900px) {
+  .kaku-nav-inner {
+    min-height: 78px;
+  }
+
+  .kaku-logo-emblem {
+    width: 53px;
+    height: 53px;
+  }
+
+  .kaku-logo-copy strong {
+    font-size: 27px;
+  }
+
+  .kaku-logo-copy small {
+    font-size: 10px;
+  }
+
+  .kaku-mobile-toggle {
+    display: block;
+    margin-left: auto;
+  }
+
+  .kaku-navigation {
+    display: none;
+    position: absolute;
+    top: 78px;
+    left: 3%;
+    width: 94%;
+    padding: 13px;
+    flex-direction: column;
+    align-items: stretch;
+    background: #102b1c;
+    border: 1px solid rgba(244, 198, 110, 0.3);
+    border-radius: 14px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+  }
+
+  .kaku-navigation.is-open {
+    display: flex;
+  }
+
+  .kaku-nav-link {
+    min-height: 43px;
+    padding: 0 13px;
+    justify-content: space-between;
+    font-size: 14px;
+  }
+
+  .kaku-dropdown {
+    position: static;
+    display: none;
+    width: 100%;
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+    box-shadow: none;
+    margin-bottom: 5px;
+  }
+
+  .kaku-nav-item:hover .kaku-dropdown,
+  .kaku-nav-item:focus-within .kaku-dropdown {
+    display: block;
+  }
+
+  .kaku-nav-actions {
+    gap: 12px;
+  }
+
+  .kaku-whatsapp {
+    display: none;
+  }
+
+  .kaku-book-button {
+    min-height: 39px;
+    padding: 0 15px;
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 420px) {
+  .kaku-logo {
+    gap: 8px;
+  }
+
+  .kaku-logo-emblem {
+    width: 45px;
+    height: 45px;
+  }
+
+  .kaku-logo-copy strong {
+    font-size: 23px;
+  }
+
+  .kaku-logo-copy small {
+    font-size: 8px;
+  }
+}
+
+.kaku-logo-image {
+  display: block;
+  width: 145px;
+  height: 65px;
+  object-fit: contain;
+  object-position: left center;
+}
+
+@media (max-width: 760px) {
+  .kaku-logo-image {
+    width: 125px;
+    height: 55px;
+  }
+}
+
+.kaku-logo-image {
+  display: block;
+  width: 175px;
+  height: 78px;
+  object-fit: contain;
+  object-position: left center;
+}
+
+@media (max-width: 760px) {
+  .kaku-logo-image {
+    width: 145px;
+    height: 65px;
+  }
+}
